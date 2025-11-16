@@ -1,5 +1,3 @@
-# Shape Generators in HoloGen
-
 HoloGen provides a suite of shape generators for creating synthetic object-domain patterns in holography datasets. These generators produce binary amplitude distributions and complex fields representing various geometric shapes with randomized parameters, enabling diverse training data for machine learning models.
 
 ## Overview
